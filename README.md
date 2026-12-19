@@ -1,6 +1,8 @@
 # PhotoStudio
 
-A small Android photo editor written in Kotlin and Jetpack Compose.
+PhotoStudio is a small Android app for editing photos and making collages, written in Kotlin with Jetpack Compose. It's a modern rewrite of a photo editor idea I first built in Java with XML layouts, rebuilt from scratch with a cleaner structure: a ViewModel holding screen state, coroutines for image work, and the Android Photo Picker instead of storage permissions.
+
+The editing maths (cropping, rotation, brightness, collage layouts) is kept separate from the Android code, so it is covered by unit tests.
 
 ## Features
 - Pick a photo with the Android Photo Picker (no storage permission needed)
