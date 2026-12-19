@@ -51,7 +51,7 @@ Open the folder in Android Studio and run the `app` configuration (Android 10 or
 
 | Home | Editor-Add Stickers  | Collage-Styleing  | Collage-Result | 
 |------|--------|---------|----------|
-| <img src="screenshoots/mainscreen.png" width="240" alt="Home screen"> | <img src="screenshoots/addstickers.png" width="240" alt="Editing a photo with a filter, frame and stickers"> | <img src="screenshoots/collagestyling.png" width="240" alt="Editing a two-photos collage with spacing and round corners "> |<img src="screenshoots/collageresult.png" width="240" alt="A two-photos collage"> |
+| <img src="screenshoots/mainscreen.jpg" width="240" alt="Home screen"> | <img src="screenshoots/addstickers.jpg" width="240" alt="Editing a photo with a filter, frame and stickers"> | <img src="screenshoots/collagestyling.jpg" width="240" alt="Editing a two-photos collage with spacing and round corners "> |<img src="screenshoots/collageresult.jpg" width="240" alt="A two-photos collage"> |
 
 ## Ideas for later
 Draggable crop box, pinch to resize stickers, undo, drag to move a photo inside its collage cell, tap two cells to swap them, keeping edits after the system closes the app.
